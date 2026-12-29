@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#12233F">
+<title>Área do cliente | Reforma na Mão</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;background:#F6F1E4;color:#0E1628;font:17px/1.45 "Segoe UI",Roboto,-apple-system,"Helvetica Neue",Arial,sans-serif;border-top:6px solid #1C6B38}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #E3B023;outline-offset:2px}
+.topo{background:#12233F;color:#fff;border-top:4px solid #E3B023;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.marca{font:700 22px/1.1 Georgia,"Times New Roman",serif;letter-spacing:.02em}
+.marca i{color:#E3B023;font-style:normal}
+.topo button,#barra button{background:none;border:2px solid #ffffff66;color:#fff;border-radius:8px;padding:8px 14px;min-height:44px;font-weight:600}
+main{max-width:620px;margin:auto;padding:28px 16px 48px}
+h1{font:700 clamp(28px,7.5vw,38px)/1.1 Georgia,"Times New Roman",serif;margin:0 0 10px}
+p{margin:0 0 16px}
+label{display:block;font-weight:700;margin:22px 0 6px}
+#cod{width:100%;height:58px;border:3px solid #12233F;border-radius:10px;background:#fff;padding:0 14px;font-size:22px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+#cod::placeholder{color:#7b8798;font-weight:400}
+.bt{display:block;width:100%;min-height:58px;border:0;border-radius:10px;background:#1C6B38;color:#fff;font-size:19px;font-weight:700;margin-top:12px}
+.bt:disabled{opacity:.65;cursor:default}
+#aviso{min-height:26px;margin:12px 0 0;font-weight:600;color:#B02020}
+.aj{border-top:2px solid #d9cfb4;margin-top:26px;padding-top:16px;font-size:16px;color:#33425a}
+.it{display:block;width:100%;text-align:left;background:#fff;border:3px solid #12233F;border-radius:12px;padding:18px;margin-bottom:14px}
+.it b{display:block;font:700 23px/1.15 Georgia,"Times New Roman",serif;margin-bottom:5px}
+.it span{display:block}
+.it em{display:inline-block;font-style:normal;font-weight:700;background:#1C6B38;color:#fff;border-radius:8px;padding:9px 16px;margin-top:12px}
+.it:hover{background:#FBF1DA}
+#visor{position:fixed;inset:0;background:#F6F1E4;display:flex;flex-direction:column;z-index:5}
+#barra{background:#1C6B38;color:#fff;display:flex;align-items:center;gap:12px;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top))}
+#barra b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#quadro{flex:1;width:100%;border:0;min-height:0}
+#carga{position:absolute;inset:60px 0 0;background:#F6F1E4;display:grid;place-content:center;text-align:center;padding:24px;font-weight:600}
+progress{width:min(260px,70vw);height:14px;accent-color:#1C6B38;margin-top:10px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="marca">REFORMA NA <i>MÃO</i></div><button id="sair" hidden>Sair</button></header>
+
+<main id="entrada">
+<h1>Entre na sua área</h1>
+<p>Digite o código que veio com a sua compra. O aparelho guarda, então é só na primeira vez.</p>
+<form id="f">
+<label for="cod">Código de acesso</label>
+<input id="cod" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX" maxlength="24" aria-describedby="aviso">
+<button class="bt" id="ok">Entrar</button>
+<p id="aviso" role="status" aria-live="polite"></p>
+</form>
+<p class="aj"><b>Onde está o código?</b><br>Na sua área de membros da Cakto, na mesma aula em que está o link desta página. O acesso à Cakto chega no e-mail da compra.</p>
+</main>
+
+<main id="menu" hidden>
+<h1 id="nome"></h1>
+<p>Toque no que quer abrir. Funciona no celular e no computador.</p>
+<div id="lista"></div>
+<p class="aj">Seus arquivos para baixar ficam na área de membros da Cakto. Este código é seu: não repasse.</p>
+</main>
+
+<div id="visor" hidden><div id="barra"><button id="volta">Voltar</button><b id="tit"></b></div><div id="carga"><div id="ct">Abrindo…</div><progress id="pg" max="100" value="0"></progress></div><iframe id="quadro" title="Conteúdo" allow="clipboard-write" hidden></iframe></div>
+
+<script>
+const A={"sal": "7bMzYm8GiP9KWztiP3p4Dg==", "voltas": 600000, "niveis": [{"iv": "XPIlHhUjqiLh+Wgd", "d": "9UCmTNJMUx8Jyh8m7CQB/2gyTiNpCtVNh8v1XoLlhBN5wpP0ExdJ9JXMlHk4OV45L2axYwyWlsq985p1186Z75oW22dvwf5ATwBKQMoqq+/TvNKjIGO0mqMj2Y85w6cgEzjySwyQtFJvDtDdOQC32TQvMLIIldiCLLuv4wb3gh4NOJzWCb/kzHww2OdL5jxHy9I+BbvJmZwYPFsMSaEifCRfTBsgvDGwrXqi7bUJsHZ19p4q/nvlAS50L+V1Tt8kEwHG/tKt/gSXV4c9JHWgLZiL/xZRWoPfhYitRzf4s9ErevmwWh/ue5oVc2bL/lYUzzygiDDoGd4app/RMzXev49k0LmuCz4hVim63IyblJbqvuNZztYJPbKRf5AZIiOhz+KyiPUpVAj9kHWPmQYZE/VFQxHBterNWXiyNe27qEA1QbchlEMa2hwNW0qtrafp1YNlUHhxX2la+sWc+6n7Jb/c1TrWJovQQrziG4PYM5vGY80KZvzv4/HMRhU5o46N2ZB2Xxwx/DwOHr1XCMemhUV/hL+Jzsc7w/bm8dEp0UYjpugkt/ZCPjAi22nkHShyR8G+gTWNgqxC96cVwmSvm5jsjXsEUWpgdZBEYgrdFrMAJD20Oacb3gsqm0Xr/RtJBBJPWmK4GmS48NveM5o8vfU5xeFJLjMbzzo0KbSx3HPP2ewPxQXdnRO36X14n4qSVQO086VDvd2IIY6BsKLUrs+68vI5HChlojLjSE7/zIXqp2XIY8tVp3awPRSk2oVcuffPCyZ9b0mQ+5xx6mgcHrEYlPPh899x5Z7uMLUgKtO5v/kBIGXAX727UEc1XqSaQhFlcQ5mqLmjNeRHY4SJ7gpT7cuVeXyzl187MGWdqSKONlcMtw=="}, {"iv": "0MEKYkcPeqgFz0Ip", "d": "sAn+WTamG+/Ep/UrN88zwB7yvctPJLrODnDtJxkZ7NEOGDa3spYhu7xt7qLgtMx5kpgfrzwpaLnsHSCQRrBnypMLKS1Gu81NzFDSG3FdExMW91Wla5FL2SEXz55KcGIZbuNGnxmZuf4YcBBuUl5BiV+hXA4YWb3atKCQg/ysh/+yB/+2KTTCNHlqZu+7XNq+ITUzkJSGtPaUWyRMO/rn0t/kcmr2Tt+YMW8CZD/JgM5OEJ4Xht0/6zvCLOc1ro85B0ol0aQMrgShE18K0zSlXF0D/NYHkKQ69ptqPhj4pkkGoSI3MzAWvbTbpcRuyb52l67D0J+Wpuwfs1Ag8ozbVw=="}]},$=i=>document.getElementById(i),G='rnm-area';
+const de64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const limpa=s=>s.toUpperCase().replace(/[^A-Z0-9]/g,'');
+const guarda=v=>{try{v?localStorage.setItem(G,v):localStorage.removeItem(G)}catch(e){}};
+const guardado=()=>{try{return localStorage.getItem(G)}catch(e){return null}};
+const abre=(k,iv,d)=>crypto.subtle.decrypt({name:'AES-GCM',iv},k,d);
+let urls=[],vez=0;
+
+async function entrar(cod){
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(cod),'PBKDF2',false,['deriveKey']);
+  const k=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:de64(A.sal),iterations:A.voltas},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  for(const n of A.niveis){try{return JSON.parse(new TextDecoder().decode(await abre(k,de64(n.iv),de64(n.d))))}catch(e){}}
+  return null;
+}
+function mostra(n){
+  $('entrada').hidden=true;$('menu').hidden=false;$('sair').hidden=false;$('nome').textContent=n.nome;
+  $('lista').replaceChildren(...n.itens.map(i=>{
+    const b=document.createElement('button');b.className='it';
+    for(const[t,x]of[['b',i.t],['span',i.s],['em',i.b]]){const e=document.createElement(t);e.textContent=x;b.append(e)}
+    b.onclick=()=>{history.pushState({v:1},'');ver(i)};return b}));
+}
+async function tenta(cod,auto){
+  const av=$('aviso'),ok=$('ok');cod=limpa(cod);
+  if(!cod){av.textContent='Digite o código para entrar.';$('cod').focus();return}
+  if(!(window.crypto&&crypto.subtle)){av.textContent='Este navegador é antigo e não abre a área. Tente pelo Chrome ou pelo Safari atualizado.';return}
+  ok.disabled=true;ok.textContent='Entrando…';av.textContent='';
+  try{
+    const n=await entrar(cod);
+    if(n){guarda(cod);mostra(n)}
+    else{guarda(null);av.textContent=auto?'O código deste aparelho não vale mais. Pegue o código atual na sua área de membros da Cakto.':'Código não encontrado. Confira as letras e os números e tente de novo.'}
+  }catch(e){av.textContent='Não abriu agora. Atualize a página e tente de novo.'}
+  ok.disabled=false;ok.textContent='Entrar';
+}
+async function ver(i){
+  const eu=++vez;$('tit').textContent=i.t;$('visor').hidden=false;$('carga').hidden=false;$('quadro').hidden=true;$('pg').hidden=false;$('pg').value=0;$('ct').textContent='Abrindo…';$('volta').focus();
+  document.body.style.overflow='hidden';
+  try{
+    const r=await fetch('/area/c/'+i.a);if(!r.ok)throw 0;
+    let buf;
+    if(r.body&&r.body.getReader){
+      const l=r.body.getReader(),p=[];let t=0;
+      for(;;){const{done,value}=await l.read();if(done)break;if(eu!=vez){l.cancel();return}p.push(value);t+=value.length;$('pg').value=Math.min(99,t/i.n*100)}
+      buf=new Uint8Array(t);let o=0;for(const x of p){buf.set(x,o);o+=x.length}
+    }else buf=new Uint8Array(await r.arrayBuffer());
+    const k=await crypto.subtle.importKey('raw',de64(i.k),'AES-GCM',false,['decrypt']);
+    const d=await abre(k,buf.subarray(0,12),buf.subarray(12)),n=new DataView(d).getUint32(0);
+    const c=JSON.parse(new TextDecoder().decode(new Uint8Array(d,4,n)));let o=4+n;
+    if(eu!=vez)return;
+    const im=c.im.map(([t,z])=>{const u=URL.createObjectURL(new Blob([new Uint8Array(d,o,z)],{type:t}));o+=z;urls.push(u);return u});
+    const u=URL.createObjectURL(new Blob([c.h.replace(/@@(\d+)@@/g,(m,x)=>im[x])],{type:'text/html;charset=utf-8'}));urls.push(u);
+    const q=$('quadro');q.onload=()=>{if(eu==vez&&q.src==u){$('carga').hidden=true}};q.hidden=false;q.src=u;
+  }catch(e){if(eu==vez){$('ct').textContent='Não carregou. Confira a internet, toque em Voltar e tente de novo.';$('pg').hidden=true}}
+}
+function fecha(){vez++;$('visor').hidden=true;document.body.style.overflow='';const q=$('quadro');q.onload=null;q.remove();const n=q.cloneNode();n.removeAttribute('src');n.hidden=true;$('visor').append(n);urls.forEach(u=>URL.revokeObjectURL(u));urls=[]}
+addEventListener('popstate',()=>{if(!$('visor').hidden)fecha()});
+$('volta').onclick=()=>history.state&&history.state.v?history.back():fecha();
+$('f').onsubmit=e=>{e.preventDefault();tenta($('cod').value)};
+$('sair').onclick=()=>{guarda(null);location.replace('/area/')};
+function comeca(){
+  const h=limpa(decodeURIComponent(location.hash.slice(1)));
+  if(h){history.replaceState(null,'','/area/');$('cod').value=h;tenta(h)}
+  else{if(history.state)history.replaceState(null,'');const g=guardado();if(g)tenta(g,1)}
+}
+addEventListener('hashchange',()=>{if(location.hash.length>1)comeca()});
+comeca();
+</script>
+</body>
+</html>
