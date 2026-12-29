@@ -260,6 +260,7 @@ const CHECKOUT={basico:'https://pay.cakto.com.br/ai52h7p',completo:'https://pay.
 const RISCADO={basico:'',completo:''};             // preço anterior, ex.: '47,90'. Só valor confirmado. Vazio = não aparece
 const DEPOIMENTOS=[];                              // relatos reais: {nome:'',quem:'',texto:'',foto:'img/x.webp',nota:5}. Vazio = trechos do material
 const PIXEL='1705273331229490';                    // pixel "Reforma na Mão". Só liga quando houver link de checkout; na prévia não conta nada
+const CLARITY='';                                  // ID do projeto no Microsoft Clarity (mapa de calor e gravações). Vazio = desligado
 // preço de cada item vendido separado. Precisa ser preço de verdade: o mesmo que ele terá se for vendido sozinho. '' = não aparece
 const VALOR={l1:'',l2:'',l3:'',l4:'',l5:'',l6:'',mapa:'',calc:'',cod:'',zap:'',olh:'',cola:'',ficha:'',glo:''};
 /* =============================== */
@@ -270,7 +271,12 @@ $$('[data-plano]').forEach(a=>{const u=CHECKOUT[a.dataset.plano];if(u)a.href=u+(
 // pixel: a página marca visita e clique; InitiateCheckout e Purchase saem do checkout, para não contar em dobro
 if(PIXEL&&!PREVIA&&!/^(localhost|127\.|$)/.test(location.hostname)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init',PIXEL);fbq('track','PageView');fbq('track','ViewContent',{content_name:'Kit Reforma na Mão',value:27.9,currency:'BRL'});
-$$('[data-plano]').forEach(a=>a.addEventListener('click',()=>fbq('trackCustom','CliqueComprar',{plano:a.dataset.plano,value:PRECO[a.dataset.plano],currency:'BRL'})));$('#px').hidden=false}
+$$('[data-plano]').forEach(a=>a.addEventListener('click',()=>fbq('trackCustom','CliqueComprar',{plano:a.dataset.plano,value:PRECO[a.dataset.plano],currency:'BRL'})));$('#px').hidden=false;
+// rolagem em números: um evento por visita em 25, 50, 75 e 90% da página, e um quando a oferta aparece
+const falta=[25,50,75,90];let quadro=0;function rola(){quadro=0;const d=document.documentElement,p=(scrollY+innerHeight)/d.scrollHeight*100;while(falta.length&&p>=falta[0])fbq('trackCustom','Rolagem'+falta.shift());if(!falta.length)removeEventListener('scroll',pede)}function pede(){quadro=quadro||requestAnimationFrame(rola)}addEventListener('scroll',pede,{passive:true});
+new IntersectionObserver((e,o)=>{if(e.some(x=>x.isIntersecting)){o.disconnect();fbq('trackCustom','ViuOferta')}},{threshold:.15}).observe($('#oferta'));
+// mapa de calor: entra só depois da página carregada, para não pesar na abertura
+if(CLARITY){$('#px').textContent='Esta página usa o pixel da Meta para medir os anúncios e o Microsoft Clarity para ver onde as pessoas tocam e até onde rolam.';const liga=()=>setTimeout(()=>{window.clarity=window.clarity||function(){(clarity.q=clarity.q||[]).push(arguments)};const t=document.createElement('script');t.async=true;t.src='https://www.clarity.ms/tag/'+CLARITY;document.head.append(t)},1500);document.readyState==='complete'?liga():addEventListener('load',liga)}}
 $$('[data-de]').forEach(p=>{const v=RISCADO[p.dataset.de];p.innerHTML=v?`<s>de R$${v}</s> por:`:'Preço de lançamento:';if(v)$(`[data-ec=${p.dataset.de}]`).innerHTML=`Você economiza <b>R$${(num(v)-PRECO[p.dataset.de]).toFixed(2).replace('.',',')}</b>`});
 // valores: cada item, soma dos livros e soma de tudo (a soma só aparece se todos tiverem preço)
 {const rs=n=>'R$\u00a0'+n.toFixed(2).replace('.',','),so=f=>{const l=Object.keys(VALOR).filter(f).map(k=>VALOR[k]);return l.every(Boolean)?l.reduce((a,x)=>a+Math.round(num(x)*100),0)/100:0},T=so(()=>1),V={...VALOR,l:so(k=>/^l\d/.test(k)),tudo:T};
