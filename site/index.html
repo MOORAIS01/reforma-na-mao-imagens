@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kit Reforma na Mão: a reforma tributária e a nota de serviço em desenho</title>
+<meta name="description" content="6 livros visuais em PDF, mapa interativo e bônus para entender a reforma tributária, emitir a nota de serviço e saber quanto sobra.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#13294F">
+<link rel="preload" as="font" type="font/woff2" href="fonte/inter.woff2" crossorigin>
+<link rel="preload" as="image" href="img/kit.webp" fetchpriority="high">
+<style>
+@font-face{font-family:Inter;src:url(fonte/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--az:#13294F;--ve:#178745;--vm:#D3262B;--am:#FFC72E;--cr:#FFF7E6;--cl:#F8FAFC;--tx:#1B2230;--mu:#5B6678;--v:2}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;color:var(--tx);background:#fff;overflow-x:hidden}
+img,svg{display:block;max-width:100%}img{height:auto}h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+section{padding:40px 15px;text-align:center}.w{max-width:1140px;margin:0 auto}
+h2{font-size:25px;font-weight:800;line-height:1.2;letter-spacing:-.9px;text-transform:uppercase;color:var(--az);max-width:900px;margin:0 auto;text-wrap:balance}
+.g{font-size:32px}.p{color:#0F0F0F;line-height:1}
+.bt{display:flex;align-items:center;justify-content:center;width:100%;max-width:360px;min-height:56px;margin:0 auto;padding:12px 30px;border:0;border-radius:4px;background:var(--ve);color:#fff;font:700 16px/1.05 Inter,sans-serif;letter-spacing:-.4px;text-transform:uppercase;text-decoration:none;text-align:center;cursor:pointer;transition:transform .3s,background .3s}
+.bt:hover{transform:scale(1.05);background:#12703A}.bt.a2{min-height:72px}.bt.pu{animation:pu 1.25s ease-in-out}@keyframes pu{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #E39A00;outline-offset:3px}
+.pi{display:inline-block;border-radius:180px;border:1px solid;font-weight:700;font-size:14px;line-height:1.2;padding:6px 12px;letter-spacing:-.2px}
+.ck li{position:relative;padding-left:23px;text-align:left}.ck li:before,.ok:before{content:"";position:absolute;left:1px;top:.42em;width:12px;height:6px;border:solid var(--ve);border-width:0 0 3px 3px;transform:rotate(-46deg)}
+/* 1 e 2 */
+.topo{background:var(--az);color:#fff;font-size:12px;line-height:32px;text-align:center;font-weight:500}
+.ab{background:var(--cl);padding-top:20px}.ab .pi{background:var(--am);border-color:#C98B00;color:var(--az);margin-bottom:9px}
+h1{font-size:30px;line-height:1.04;font-weight:800;letter-spacing:-.9px;max-width:880px;margin:0 auto 10px;color:#1F6FC4;text-wrap:balance}h1 b{font-weight:800;color:var(--vm);display:block}h1 i{font-style:normal;color:#15181F}h1 em{font-style:normal;color:var(--ve)}
+.sub{font-size:16.5px;line-height:1.35;max-width:640px;margin:0 auto 14px;text-wrap:balance}.kit{width:100%;max-width:370px;aspect-ratio:800/683;border-radius:24px;margin:0 auto 10px}.ab .tx{font-size:15px;max-width:690px;margin:0 auto}
+.ab .ck{font-size:13.5px;line-height:1.45;max-width:720px;margin:14px auto 12px}.ab .ck li{padding-block:1px}.ab .mi{font-size:14px;line-height:1.25;margin-top:20px}
+/* 3 carrossel */
+.ve{background:var(--cr);padding-inline:0}.ve h2{padding:0 15px}.ve .im{width:calc(100% - 19px);max-width:371px;border-radius:20px;margin:22px auto 20px;aspect-ratio:1;background:#fff}.ve .tx{color:var(--mu);font-size:15px;padding:22px 15px 0;max-width:800px;margin:0 auto}
+.co{overflow:hidden}.tr{display:flex;gap:20px;width:max-content;animation:co calc(var(--n)*5s) linear infinite}.tr img{width:calc((100vw - (var(--v) - 1)*20px)/var(--v));border-radius:8px;background:#E9E4D6}.co:hover .tr{animation-play-state:paused}@keyframes co{to{transform:translateX(calc(-50% - 10px))}}
+#pags img{aspect-ratio:420/594}#uso{padding:10px 0;background:#FDF6F7}#uso img{aspect-ratio:1}
+/* 4 possui */
+.po{background:var(--cl)}.g4{display:grid;gap:12px;max-width:440px;margin:22px auto 0}.ca{background:#fff;border:1px solid rgba(46,46,46,.28);border-radius:16px;padding:14px;display:grid;grid-template-columns:54px 1fr;column-gap:14px;text-align:left;align-content:center}.ca svg{width:54px;height:54px;grid-row:1/3;align-self:center}.ca h3{font-size:18.5px;line-height:1.2;font-weight:700;color:var(--az);margin-bottom:4px}.ca p{color:#444;font-size:15px;line-height:1.4}
+/* 7 */
+.qu{background:var(--cr);padding-block:22px 26px}.qu h2{font-size:20px}.qu p{color:#B84300;font-size:15px;margin:3px 0 12px;font-weight:500}
+/* 9 tudo */
+.tu{background:#FFE6E6;padding-inline:15px}.tu h2{font-size:29px;line-height:1}.bx{position:relative;background:var(--cr);border:1px solid #3FA7D6;border-radius:20px;padding:28px 18px 8px;margin:36px auto 40px}.bx>.pi,.of>.pi.me{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);white-space:nowrap}.gr{background:#97EE86;border-color:#00B80E;color:#0D3312}
+.bx h3{font-size:25px;line-height:1;font-weight:800;letter-spacing:-.9px;text-transform:uppercase;color:var(--az);max-width:760px;margin:0 auto 10px;text-wrap:balance}.bx .tx{font-size:15px;max-width:640px;margin:0 auto 18px}.bx .im{border-radius:20px;margin:0 auto 20px;width:100%;max-width:519px;aspect-ratio:1}
+.li li{padding:9px 0 9px 23px;border-bottom:1px solid rgba(27,34,48,.55);line-height:1.45}.li li:last-child{border:0}.li li:before{top:1.15em}.li .lv{display:flex;gap:12px;align-items:center;padding-left:0}.li .lv:before{display:none}.li .lv img{flex:none;width:66px;border-radius:3px;box-shadow:0 2px 6px rgba(10,16,32,.35)}
+.fo{background:#E01F25;border-color:#A80000;color:#fff;padding:10px 14px}.tu>.w>.fo{margin-top:16px}.ar{font-size:14.5px;font-weight:600;color:var(--mu);margin-top:14px}
+.fx{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -15px;padding:4px 15px 16px;scrollbar-width:thin}.fx>*{flex:0 0 min(300px,calc(100vw - 72px));scroll-snap-align:center}
+.gb{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:10px;text-align:left}.bo{position:relative;background:#fff;border-radius:15px;overflow:hidden;display:flex;flex-direction:column}.bo>img{width:100%;aspect-ratio:680/558}.nu{position:absolute;right:10px;top:10px;background:#FFD21F;border:1px solid #D30000;border-radius:10px;font-size:13px;font-weight:800;padding:5px 10px;color:#1B2230;z-index:3}
+.bo .c{padding:14px 18px 18px;display:flex;flex-direction:column;flex:1}.bo h3{font-size:21px;line-height:1.2;font-weight:700;color:var(--az);margin-bottom:6px;letter-spacing:-.4px}.bo .ck{font-size:15.5px;line-height:1.4;margin:12px 0 14px}.bo .ck li{padding-block:3px}.bo .ck li:before{top:.75em}.va{margin-top:auto;background:#2B2F36;color:#fff;border:1px solid #59CD90;border-radius:10px;text-align:center;font-size:14px;font-weight:600;padding:7px}.va b{font-weight:800}.va span{display:block;font-size:17px;color:#FFD21F;line-height:1.3}.lv em{display:inline-block;margin-left:8px;font-style:normal;font-weight:700;color:#0B7A20;white-space:nowrap}#lc li{display:flex;justify-content:space-between;gap:12px}#lc em{flex:none;font-style:normal;font-weight:700;color:#0B7A20;white-space:nowrap}.so{background:#F0FDF4;border:1px solid #28C93A;border-radius:10px;padding:12px;font-size:16px;line-height:1.45}.so s,.de s{color:#C40D12}.so b{font-size:19px;color:#0B7A20}
+/* mapa */
+#mapa{background:#F6F1E4;font-family:Inter,sans-serif}#mapa .ci{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--az);color:#fff;padding:8px 110px 8px 14px;min-height:54px;font-weight:600;font-size:15.5px;line-height:1.2}
+#vt{border:0;background:#33507F;color:#fff;font:600 14.5px Inter,sans-serif;border-radius:8px;padding:9px 12px;cursor:pointer;visibility:hidden;white-space:nowrap}
+#pa{position:relative;height:372px;overflow:hidden}#pa svg{position:absolute;inset:0;width:100%;height:100%;max-width:none}#pa path{fill:none;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;animation:li .45s ease-out forwards}@keyframes li{to{stroke-dashoffset:0}}
+.nd{position:absolute;display:flex;align-items:center;gap:8px;border:0;border-radius:11px;color:#fff;font:600 15px/1.2 Inter,sans-serif;letter-spacing:-.2px;text-align:left;padding:0 11px;cursor:pointer;animation:en .35s .12s both}@keyframes en{from{opacity:0;transform:translateX(-14px)}}
+.nd span{flex:1}.nd i{flex:none;font-style:normal;width:22px;height:22px;line-height:21px;border-radius:50%;background:rgba(255,255,255,.25);text-align:center}.nd.ra{font-weight:700;justify-content:center}#pa .nd.fo{font-size:15px;padding:0 11px;margin:0}.nd.fo{background:#fff!important;color:var(--tx);border:2.5px solid}.nd.mais{background:none!important;color:var(--mu);border:2px dashed #9AA3B2;cursor:default;font-weight:500;font-size:14px}
+.nd.dica{box-shadow:0 0 0 4px var(--am);animation:en .35s .12s both,di 1.3s .5s infinite}@keyframes di{50%{box-shadow:0 0 0 10px rgba(255,199,46,.45)}}.nd.dica:after{content:"toque aqui";position:absolute;right:10px;bottom:-19px;background:var(--am);color:var(--az);font-size:13.5px;font-weight:700;border-radius:6px;padding:3px 9px;box-shadow:0 2px 5px rgba(18,35,63,.3);pointer-events:none;z-index:2}
+#fi{position:absolute;inset:0;background:#F6F1E4;display:flex;gap:14px;padding:14px;align-items:center;justify-content:center;animation:so .35s}@keyframes so{from{transform:translateY(60%);opacity:0}}#fi img{width:56%;max-width:235px;max-height:344px;object-fit:contain}#fi div{flex:0 1 190px;font-size:15px;line-height:1.35}#fi b{display:block;color:var(--az)}#fi p+p{margin-top:12px}#fi a{color:#14642F;font-weight:700}
+/* 10 oferta */
+.of2{display:grid;gap:28px;max-width:340px;margin:0 auto}.oh{background:#EFF6FF}.oh .fo{margin-bottom:22px}.oh h2{line-height:1}.ri{height:34px}
+.of{position:relative;background:#fff;border:1px solid rgba(41,41,41,.54);border-radius:15px;box-shadow:0 0 10px rgba(0,0,0,.23);padding:20px}.of h3{font-size:36px;line-height:1.18;font-weight:800;letter-spacing:-.9px;text-transform:uppercase;color:var(--az);margin-bottom:14px}.of .im{margin:0 auto 10px;aspect-ratio:1;width:100%;max-width:400px}.of .li li{border-color:#D5D5D5}
+.of .li b{font-weight:700}.of .nao{color:var(--mu);font-size:14.5px;line-height:1.4;padding-top:8px}.de{color:#C40D12;margin-top:14px}.de s{margin-right:4px}.pc{font-size:61px;line-height:1.15;font-weight:700;color:var(--ve);letter-spacing:-2px;white-space:nowrap}.ec{margin:4px 0 16px}.ec:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#12B312;margin-right:7px;vertical-align:2px}.of .bt{max-width:none}
+.am{display:block;background:#FEF1BE;border:1px solid #FDCA02;border-radius:10px;padding:14px;margin-top:16px;font-size:15px;line-height:1.4;color:#3D3520;text-decoration:none}.am u{display:block;margin-top:4px;font-weight:700}.tr1{font-weight:700;color:var(--az);margin:18px 0 4px}#completo{border:3px solid #12B312;scroll-margin-top:24px}#completo .im{aspect-ratio:760/1205;max-width:440px}#completo .li{margin-bottom:18px}.of.ba{padding:18px;box-shadow:none;background:#F8FAFC;border-color:#CBD5E1}.ba h3{font-size:21px;letter-spacing:-.4px;margin-bottom:8px}.bl{display:flex;align-items:center;gap:14px;text-align:left}.bl img{width:84px;height:84px;border-radius:8px}.ba .pc{font-size:32px;letter-spacing:-1px;color:var(--az);margin-top:8px}.ba .ec{margin:0 0 10px;font-size:14px}.lk{display:flex;align-items:center;justify-content:center;min-height:48px;border:2px solid #94A3B8;border-radius:4px;color:var(--az);font-weight:700;text-decoration:none}
+.mc{display:block;background:#F0FDF4;border-color:#28C93A;color:#0B7A20;font-weight:600;padding:9px;margin-bottom:6px}.of .fo{display:block;margin:6px 0 22px}
+.pg{display:flex;gap:8px;justify-content:center;margin-top:16px;color:#6B7280;font-size:13px;font-weight:600}.pg span{border:1px solid #CBD0D8;border-radius:5px;padding:3px 10px}
+/* 11 trechos ou depoimentos */
+.dp .g,.ac .g,.fq .g,.dp h2{font-size:33px}.dp>p{color:#444;margin:12px auto 18px;max-width:700px}.ro{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -15px;padding:4px 15px 18px;scrollbar-width:thin}.ro>*{flex:0 0 calc(100vw - 54px);max-width:350px;scroll-snap-align:center;background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(10,16,32,.16);overflow:hidden}.ro img{width:100%;aspect-ratio:680/576;background:#eee}.ro .c{padding:16px 18px 20px}.ro h3{font-size:18px;font-weight:700;line-height:1.25}.ro p{color:#5A606B;margin-top:6px;font-size:15.5px;line-height:1.45}.ro .de1{padding:30px 24px}.de1 .av{width:70px;height:70px;border-radius:50%;margin:0 auto 24px;aspect-ratio:1}.de1 .es{color:#F5B800;letter-spacing:6px;font-size:20px}
+/* 12 a 15 */
+.ga{background:#F8FDFF}.ga svg{width:130px;height:130px;margin:0 auto 14px}.ga h2{font-size:24px;line-height:1}.ga .li{margin:14px 0 18px}.ga .li li{text-align:left;padding-left:14px;border-color:#C9CED6}.ga .li li:before{width:5px;height:5px;border:0;border-radius:50%;background:#15181F;top:1.45em;left:0}.ga p{color:#444}
+.ac{padding-bottom:30px}.ac .sb{font-size:16px;font-weight:700;margin:8px 0 22px;text-transform:uppercase}.g4p{display:grid;gap:18px;max-width:440px;margin:0 auto 26px}.g4p>div{display:grid;grid-template-columns:56px 1fr;column-gap:16px;text-align:left;align-content:center}.g4p svg{width:56px;height:56px;grid-row:1/3;align-self:center}.g4p h3{font-size:18px;line-height:1.25;font-weight:700;color:#15181F;margin-bottom:3px}.g4p p{color:#444;font-size:15px;line-height:1.4}
+.fq{padding-top:14px}.fq .q{max-width:1000px;margin:18px auto 0;text-align:left}details{border-bottom:1px solid #15181F}summary{cursor:pointer;list-style:none;padding:19px 26px 19px 0;line-height:1.15;font-weight:500;position:relative}summary::-webkit-details-marker{display:none}summary:after{content:"+";position:absolute;right:4px;top:12px;font-size:23px;font-weight:400}details[open] summary:after{content:"–"}details p{padding:0 0 18px;color:#444}
+footer{background:#000;color:#E4E4E4;text-align:center;font-size:12px;line-height:1.5;padding:40px 20px 54px}footer p{max-width:760px;margin:0 auto 14px}footer .d{font-size:16px;color:#fff;margin-bottom:34px}
+#av{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#15181F;color:#fff;border-radius:10px;padding:13px 18px;font-size:15px;width:max-content;max-width:calc(100vw - 30px);opacity:0;visibility:hidden;transition:opacity .2s;z-index:9}#av.on{opacity:1;visibility:visible}
+@media(max-width:350px){h1{font-size:27px}.nd,#pa .nd.fo{font-size:13px;padding:0 8px;gap:5px}.pc{font-size:52px}.of h3{font-size:31px}}
+@media(min-width:768px){:root{--v:3}}
+@media(min-width:1000px){:root{--v:5}section{padding:64px 20px}h2,.g{font-size:50px;line-height:1.02}
+.topo{font-size:16px;line-height:56px}.ab{padding-top:20px}.ab .pi{font-size:16px;padding:8px 14px;margin-bottom:16px}h1{font-size:54px;line-height:1;margin-bottom:16px}.sub{font-size:21px;margin-bottom:18px}.kit{max-width:560px;margin-bottom:18px}.ab .tx{font-size:20px}.ab .ck{font-size:16px;line-height:1.5;margin:22px auto 26px}.ab .mi{font-size:15px;margin-top:26px}
+.bt{font-size:20px;width:max-content;max-width:none;min-height:60px;padding:14px 40px}.bt.a2{min-height:60px}
+.ve{padding-inline:0}.ve .im{max-width:505px;margin:24px auto 20px}.ve .tx{font-size:20px}
+.g4{grid-template-columns:1fr 1fr;gap:20px;max-width:1120px;margin-top:34px}.ca{grid-template-columns:70px 1fr;padding:24px 20px;column-gap:18px}.ca svg{width:70px;height:70px}.ca h3{font-size:23px}.ca p{font-size:16px}
+.qu{padding-block:44px}.qu h2{font-size:47px}.qu p{font-size:20px;margin:12px 0 20px}
+.tu{padding-inline:20px}.tu h2{font-size:50px}.ar{display:none}.fx{display:contents}.bx{max-width:1120px;padding:44px 60px 26px}.bx>.pi{font-size:17px}.bx h3{font-size:41px}.bx .tx{font-size:20px}.bx .li{max-width:960px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}.fo{font-size:24px;padding:12px 24px}.of .fo{font-size:18px}
+.gb{grid-template-columns:repeat(3,1fr);gap:20px;max-width:1140px;margin:30px auto 0}#mc{grid-column:span 2}
+.of2{grid-template-columns:520px 340px;justify-content:center;max-width:none;align-items:start;gap:40px}.of h3{font-size:36px}.ba h3{font-size:22px}.pc{font-size:74px}.ba .pc{font-size:34px}
+.dp h2,.ac .g,.fq .g{font-size:52px}.dp>p{font-size:18px}.ro{max-width:1140px;margin:0 auto;padding:4px 6px 18px}.ro>*{flex-basis:350px}
+.ga .w{display:grid;grid-template-columns:480px 1fr;align-items:center;max-width:1140px}.ga svg{width:300px;height:300px;margin:0 auto}.ga h2{font-size:40px}
+.g4p{grid-template-columns:repeat(4,1fr);max-width:1140px;gap:24px;margin-bottom:36px}.g4p>div{display:block;text-align:center}.g4p svg{width:81px;height:81px;margin:0 auto 12px}.g4p h3{font-size:20px}.g4p p{font-size:16px}
+footer{padding:50px 20px 40px}footer .d{margin-bottom:16px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}.tr{animation:none!important}.co{overflow-x:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ok" viewBox="0 0 40 40"><circle cx="18" cy="22" r="16" fill="#A9EE9B"/><path d="M8 20l9 10L36 8" fill="none" stroke="#0C8A3E" stroke-width="7"/></symbol></svg>
+
+<!-- 1 faixa -->
+<div class="topo">⚡ PREÇO DE LANÇAMENTO</div>
+
+<!-- 2 abertura: continua a última cena do vídeo -->
+<section class="ab"><div class="w">
+  <span class="pi">KIT REFORMA NA MÃO</span>
+  <h1><b>Ainda não entendeu a reforma de 2027?</b> <em>Olha ela desenhada.</em></h1>
+  <p class="sub"><b>6 livros visuais em PDF</b>, mapa interativo e bônus para emitir a nota de serviço e saber quanto sobra.</p>
+  <img class="kit" src="img/kit.webp" width="800" height="683" fetchpriority="high" alt="Kit Reforma na Mão: os 6 livros e o mapa interativo no celular">
+  <ul class="ck">
+    <li>IBS, CBS e Imposto Seletivo explicados em desenho</li>
+    <li>O que muda ano a ano, até 2033</li>
+    <li>A nota de serviço desenhada, campo por campo</li>
+    <li>36 situações do dia a dia para consultar</li>
+    <li>Folha de conta para saber quanto sobra</li>
+  </ul>
+  <a class="bt" href="#oferta">Quero o kit completo</a>
+  <p class="mi"><b>6 livros + 8 bônus por R$ 27,90</b>, pagamento único</p>
+  <p class="mi">Digital: abra no 📱 celular ou 🖨️ imprima em casa.<br>Base: EC 132/2023 e LC 214/2025</p>
+</div></section>
+
+<!-- 3 por dentro -->
+<section class="ve">
+  <h2>Quando vira desenho, a reforma fica fácil de entender</h2>
+  <img class="im" src="img/dentro.webp" width="760" height="730" loading="lazy" alt="Livro O imposto mudou e quatro páginas abertas do kit">
+  <div class="co" id="pags" aria-label="Páginas reais do kit" role="img"></div>
+  <p class="tx">Estas são <b>páginas reais do Kit Reforma na Mão</b>. Você olha o desenho, vê o exemplo em reais e entende o que fazer.</p>
+</section>
+
+<!-- 4 possui -->
+<section class="po"><div class="w">
+  <h2>O que você resolve com o kit</h2>
+  <div class="g4">
+    <div class="ca"><svg viewBox="0 0 64 64" stroke="#15181F" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="9" width="54" height="42" rx="4" fill="#FFE08A"/><rect x="24" y="24" width="16" height="12" rx="3" fill="#fff"/><path d="M24 27L16 20M24 33l-8 7M40 27l8-7M40 33l8 7" fill="none"/><circle cx="14" cy="18" r="4.5" fill="#FF6B6B"/><circle cx="14" cy="42" r="4.5" fill="#4DABF7"/><circle cx="50" cy="18" r="4.5" fill="#51CF66"/><circle cx="50" cy="42" r="4.5" fill="#FF922B"/><path d="M22 58h20"/></svg><h3>A reforma em desenho</h3><p>Veja o que sai, o que entra e quando muda, ano a ano, sem ler a lei inteira.</p></div>
+    <div class="ca"><svg viewBox="0 0 64 64" stroke="#15181F" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5h30l10 10v44H12z" fill="#D0EBFF"/><path d="M42 5v10h10" fill="#fff"/><path d="M20 22h22M20 30h24M20 38h14" fill="none"/><circle cx="43" cy="46" r="11" fill="#51CF66"/><path d="M38 46l4 4 7-8" fill="none" stroke="#fff" stroke-width="3.4"/></svg><h3>A nota passo a passo</h3><p>7 lugares para olhar, a cidade certa e a conferência de 30 segundos antes de emitir.</p></div>
+    <div class="ca"><svg viewBox="0 0 64 64" stroke="#15181F" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="5" width="34" height="54" rx="4" fill="#E5DBFF"/><rect x="14" y="11" width="22" height="10" rx="2" fill="#fff"/><path d="M16 30h2M25 30h2M34 30h1M16 39h2M25 39h2M34 39h1M16 48h2M25 48h2" stroke-width="4.4"/><circle cx="46" cy="44" r="13" fill="#FFD43B"/><path d="M50 39c-2-2-8-2-8 1.500s8 3 8 6.500-6 3.500-8 1M46 35v18" fill="none"/></svg><h3>Quanto sobra para você</h3><p>Faça a conta antes de dar o preço ou o desconto.</p></div>
+    <div class="ca"><svg viewBox="0 0 64 64" stroke="#15181F" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M4 14h20l5 6h23v34H4z" fill="#FFC078"/><rect x="11" y="27" width="26" height="20" rx="2" fill="#fff"/><circle cx="18" cy="34" r="3.200" fill="#4DABF7"/><path d="M14 42c1-4 7-4 8 0M27 33h6M27 39h6" fill="none"/><path d="M40 8h20v14H50l-5 5v-5h-5z" fill="#69DB7C"/><path d="M45 15h10" fill="none"/></svg><h3>Clientes organizados</h3><p>Uma ficha para cada um, mensagens prontas e o que responder quando a empresa reclama da nota.</p></div>
+  </div>
+</div></section>
+
+<!-- 6 fotos de uso -->
+<section id="uso"><div class="co" id="fotos" role="img" aria-label="O kit em uso na mesa da cozinha: livro aberto, mapa no celular, ficha e cola da mesa"></div></section>
+
+<!-- 7 pergunta -->
+<section class="qu"><div class="w">
+  <h2>Quantas notas você ainda vai emitir na dúvida?</h2>
+  <p>Kit completo por R$ 27,90, preço de lançamento</p>
+  <a class="bt a2" href="#oferta">Quero tirar minhas dúvidas</a>
+</div></section>
+
+<!-- 9 tudo que vai receber -->
+<section class="tu"><div class="w">
+  <h2>O que vem dentro do seu kit</h2>
+  <div class="bx">
+    <span class="pi gr">⚡ 6 LIVROS EM PDF, 63 PÁGINAS</span>
+    <h3>Cada livro resolve uma parte do seu dia.</h3>
+    <ul class="ck li">
+      <li class="lv"><img src="img/c1.webp" width="160" height="226" loading="lazy" alt=""><span><b>O imposto mudou.</b> A reforma, a nota desenhada e as 36 situações<em data-v="l1"></em></span></li>
+      <li class="lv"><img src="img/c2.webp" width="160" height="226" loading="lazy" alt=""><span><b>Quanto sobra?</b> Quanto cai na conta e quanto fica com você<em data-v="l2"></em></span></li>
+      <li class="lv"><img src="img/c3.webp" width="160" height="226" loading="lazy" alt=""><span><b>Carteira sem incêndio.</b> Os dados de cada cliente em uma ficha<em data-v="l3"></em></span></li>
+      <li class="lv"><img src="img/c4.webp" width="160" height="226" loading="lazy" alt=""><span><b>Emite sem errar.</b> A conferência de 30 segundos<em data-v="l4"></em></span></li>
+      <li class="lv"><img src="img/c5.webp" width="160" height="226" loading="lazy" alt=""><span><b>Lia × Rafa.</b> A reforma em quadrinhos<em data-v="l5"></em></span></li>
+      <li class="lv"><img src="img/c6.webp" width="160" height="226" loading="lazy" alt=""><span><b>Cadeado no crédito.</b> O que fazer quando a empresa diz que a nota travou<em data-v="l6"></em></span></li>
+      <li>Desconto, sinal, parcela e Pix que cai menor</li>
+      <li>MEI, Simples e cliente empresa</li>
+      <li>Nota errada: cancelar, substituir ou ajustar</li>
+    </ul>
+  </div>
+
+  <h2>Junto com os livros, vêm as ferramentas</h2>
+  <span class="pi fo">🔥 8 BÔNUS EXCLUSIVOS</span>
+  <p class="ar">Arraste para o lado e veja um por um 👉</p>
+  <div class="gb" id="bonus"><div class="fx" tabindex="0" role="region" aria-label="Bônus 1 a 7">
+    <div class="bo"><span class="nu">BÔNUS #1</span><img src="img/b1.webp" width="680" height="558" loading="lazy" alt="Cola da mesa numa prancheta, ao lado do computador"><div class="c"><h3>Cola da mesa</h3><p>Uma folha para deixar do lado do computador e olhar antes de emitir.</p><ul class="ck"><li>7 olhadas na nota</li><li>Que cidade vale em cada serviço</li><li>O que entra na conta e o que fica fora</li></ul><p class="va"><span data-v="cola"></span>No kit completo: <b>INCLUSO</b></p></div></div>
+    <div class="bo"><span class="nu">BÔNUS #2</span><img src="img/b2.webp" width="680" height="558" loading="lazy" alt="Páginas com mensagens prontas de WhatsApp"><div class="c"><h3>Manda no Zap</h3><p>12 mensagens prontas. Copie, troque o nome e mande.</p><ul class="ck"><li>Pedir CPF, CNPJ e endereço</li><li>Combinar desconto, sinal e taxa</li><li>Responder empresa que reclama da nota</li></ul><p class="va"><span data-v="zap"></span>No kit completo: <b>INCLUSO</b></p></div></div>
+    <div class="bo"><span class="nu">BÔNUS #3</span><img src="img/b3.webp" width="680" height="558" loading="lazy" alt="Ficha antes da nota, em branco e preenchida"><div class="c"><h3>Ficha antes da nota</h3><p>Preencha no serviço. Em casa é só copiar para o emissor.</p><ul class="ck"><li>Ficha em branco para imprimir à vontade</li><li>Ficha preenchida de exemplo</li><li>Espaço para anotar o que perguntar ao contador</li></ul><p class="va"><span data-v="ficha"></span>No kit completo: <b>INCLUSO</b></p></div></div>
+    <div class="bo"><span class="nu">BÔNUS #4</span><img src="img/b6.webp" width="680" height="558" loading="lazy" alt="Telas da calculadora de IBS e CBS no celular"><div class="c"><h3>Calculadora de IBS e CBS</h3><p>Ponha o valor do serviço e veja quanto de imposto vai na nota.</p><ul class="ck"><li>CBS, IBS e total na hora</li><li>Marque o que entra e o que fica fora</li><li>Escolha a redução: 30%, 50% ou 60%</li><li>O artigo da lei ao lado da conta</li><li>Abre no celular e no computador, sem internet</li></ul><p class="va"><span data-v="calc"></span>No kit completo: <b>INCLUSO</b></p></div></div>
+    <div class="bo"><span class="nu">BÔNUS #5</span><img src="img/b7.webp" width="680" height="558" loading="lazy" alt="Páginas da Tabela de Códigos da Nota"><div class="c"><h3>Tabela de Códigos da Nota</h3><p>Os códigos que a nota pede, explicados com desenho, em 4 páginas.</p><ul class="ck"><li>34 serviços comuns com os códigos lado a lado</li><li>NBS: qual é o serviço</li><li>cIndOp: em qual cidade ele vale</li><li>cClassTrib e CST: quanto de imposto e qual a situação</li></ul><p class="va"><span data-v="cod"></span>No kit completo: <b>INCLUSO</b></p></div></div>
+    <div class="bo"><span class="nu">BÔNUS #6</span><img src="img/b8.webp" width="680" height="558" loading="lazy" alt="Páginas do Glossário Visual"><div class="c"><h3>Glossário Visual</h3><p>24 palavras que o contador usa, com desenho, em 3 páginas.</p><ul class="ck"><li>As pessoas da nota: quem faz, quem paga, quem recebe</li><li>As palavras da conta, do preço até o imposto</li><li>As palavras do pagamento</li><li>Cada uma com exemplo e artigo da lei</li></ul><p class="va"><span data-v="glo"></span>No kit completo: <b>INCLUSO</b></p></div></div>
+    <div class="bo"><span class="nu">BÔNUS #7</span><img src="img/b5.webp" width="680" height="558" loading="lazy" alt="Páginas de A reforma numa olhada"><div class="c"><h3>A reforma numa olhada</h3><p>O principal da reforma em 4 páginas, com o artigo da lei do lado.</p><ul class="ck"><li>Quadro antes e depois</li><li>Linha do tempo até 2033</li><li>Imposto Seletivo e quem paga menos</li><li>Cashback: quem recebe imposto de volta</li><li>14 palavras difíceis traduzidas</li></ul><p class="va"><span data-v="olh"></span>No kit completo: <b>INCLUSO</b></p></div></div>
+    </div>
+    <div class="bo" id="mc"><span class="nu">BÔNUS #8</span>
+      <div id="mapa"><div class="ci"><span id="di" aria-live="polite">Toque na situação</span><button id="vt" type="button">Voltar</button></div><div id="pa"></div></div>
+      <div class="c"><h3>Mapa interativo</h3><p>Toque no que aconteceu e ele mostra a página certa. Experimente aqui em cima.</p><ul class="ck"><li>Os 6 livros ligados em um mapa só</li><li>Busca por palavra: digite “desconto” e ele acha</li><li>Abre no navegador, sem instalar nada</li><li>Vem também uma versão para imprimir</li></ul><p class="va"><span data-v="mapa"></span>No kit completo: <b>INCLUSO</b></p></div></div>
+  </div>
+</div></section>
+
+<!-- 10 oferta -->
+<section class="oh" id="oferta"><div class="w">
+  <span class="pi fo">🔥 PREÇO DE LANÇAMENTO</span>
+  <h2 class="g">Leve o kit completo por R$ 27,90</h2>
+  <div class="ri"></div>
+  <div class="of2">
+    <div class="of" id="completo"><span class="pi gr me">⚡ MAIS COMPLETO</span><h3>Kit completo</h3><img class="im" src="img/completo.webp" width="760" height="1205" loading="lazy" alt="Os 6 livros na mesa e, embaixo, o mapa no celular e os outros bônus">
+      <span class="pi mc">⚡ 6 livros + 8 bônus</span>
+      <p class="de" data-de="completo"></p><p class="pc">R$27,90</p><p class="ec" data-ec="completo">Pagamento único</p>
+      <a class="bt" href="#oferta" data-plano="completo">Quero o kit completo</a>
+      <p class="pg"><span>Pix</span><span>Cartão</span></p>
+      <p class="tr1">Tudo que você recebe:</p>
+      <ul class="ck li" id="lc"><li><span><b>6 livros em PDF</b>, 63 páginas, com as 36 situações da nota</span><em data-v="l"></em></li><li><span>🎁 Mapa interativo, com versão para imprimir</span><em data-v="mapa"></em></li><li><span>🎁 Calculadora de IBS e CBS</span><em data-v="calc"></em></li><li><span>🎁 Tabela de Códigos da Nota</span><em data-v="cod"></em></li><li><span>🎁 Manda no Zap, 12 mensagens prontas</span><em data-v="zap"></em></li><li><span>🎁 A reforma numa olhada, em 4 páginas</span><em data-v="olh"></em></li><li><span>🎁 Cola da mesa</span><em data-v="cola"></em></li><li><span>🎁 Ficha antes da nota</span><em data-v="ficha"></em></li><li><span>🎁 Glossário Visual</span><em data-v="glo"></em></li></ul>
+      <p class="so" hidden>Tudo separado: <s data-v="tudo"></s><br><b>No kit completo: R$&nbsp;27,90</b></p>
+    </div>
+    <div class="of ba"><h3>Só o Livro 1</h3>
+      <div class="bl"><img src="img/basico.webp" width="300" height="300" loading="lazy" alt="Capa do Livro 1, O imposto mudou"><p>As 36 situações da nota de serviço, em 18 páginas.</p></div>
+      <p class="nao">Não vem com os outros 5 livros, o mapa e os bônus.</p>
+      <p class="pc">R$17,90</p><p class="ec" data-ec="basico">Pagamento único</p>
+      <a class="lk" href="#oferta" data-plano="basico">Quero só o Livro 1</a>
+      <a class="am" href="#completo">Com mais <b>R$ 10,00</b> você leva os 6 livros, o mapa e todos os bônus<span id="mv"></span>. <u>Ver o kit completo</u></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- 11 depoimentos: aparece quando DEPOIMENTOS tiver relatos reais; até lá, trechos reais do material -->
+<section class="dp" id="dep"><h2 class="p">Leia um pedaço antes de comprar</h2><p>Trechos reais, do jeito que chegam para você.</p>
+  <div class="ro" tabindex="0" role="region" aria-label="Trechos do material">
+    <div><img src="img/t4.webp" width="680" height="707" loading="lazy" alt="Quadro antes e depois da reforma"><div class="c"><h3>O que era e o que fica</h3><p>O quadro antes e depois, em cinco perguntas. De A reforma numa olhada.</p></div></div>
+    <div><img src="img/t1.webp" width="680" height="707" loading="lazy" alt="Dois descontos comparados: R$ 900 e R$ 1.000"><div class="c"><h3>O mesmo desconto, duas notas</h3><p>Uma palavra muda o valor que entra na conta do imposto. Do Livro 1.</p></div></div>
+    <div><img src="img/t2.webp" width="680" height="707" loading="lazy" alt="Quadrinho da Lia e do Rafa sobre o desconto do dia 5"><div class="c"><h3>Lia explica, Rafa entende</h3><p>A mesma regra contada em historinha. Do Livro 5.</p></div></div>
+    <div><img src="img/t3.webp" width="680" height="707" loading="lazy" alt="Nota com seis erros para achar"><div class="c"><h3>Ache os 6 erros desta nota</h3><p>Um treino rápido para o seu olho antes de emitir. Do Livro 4.</p></div></div>
+  </div>
+</section>
+
+<!-- 12 garantia -->
+<section class="ga"><div class="w">
+  <svg viewBox="0 0 200 200" role="img" aria-label="Garantia de 7 dias"><path d="M58 120l-22 68 30-10 18 22 20-62zM142 120l22 68-30-10-18 22-20-62z" fill="#D3262B"/><circle cx="100" cy="86" r="80" fill="#FFC72E"/><circle cx="100" cy="86" r="80" fill="none" stroke="#C98B00" stroke-width="5" stroke-dasharray="9 6"/><circle cx="100" cy="86" r="62" fill="#13294F" stroke="#fff" stroke-width="3"/><text x="100" y="98" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-weight="800" font-size="62">7</text><text x="100" y="124" text-anchor="middle" fill="#FFC72E" font-family="Inter,sans-serif" font-weight="800" font-size="21">DIAS</text></svg>
+  <div><h2 class="p">Garantia de 7 dias: olhe tudo com calma</h2>
+  <p style="margin-top:8px">Você tem <b>7 dias</b> para pedir o dinheiro de volta se achar que:</p>
+  <ul class="ck li"><li>o kit não deixou a reforma mais clara para você</li><li>ele não serve para o tipo de serviço que você faz</li><li>ou você só mudou de ideia</li></ul>
+  <p>É só pedir. Você recebe de volta <b>o valor que pagou</b> e não precisa explicar o motivo.</p><p style="margin-top:12px;font-size:14.500px">Direito garantido na compra pela internet: artigo 49 do Código de Defesa do Consumidor.</p></div>
+</div></section>
+
+<!-- 13 acesso -->
+<section class="ac"><div class="w">
+  <h2 class="g p">Como você recebe</h2><p class="sb">(em 4 passos)</p>
+  <div class="g4p">
+    <div><svg viewBox="0 0 64 64"><path d="M4 10h9l7 30h30l7-22H16" fill="#74C0FC" stroke="#1C6FB8" stroke-width="3.500" stroke-linejoin="round"/><circle cx="25" cy="52" r="5" fill="#1C6FB8"/><circle cx="46" cy="52" r="5" fill="#1C6FB8"/><circle cx="49" cy="14" r="12" fill="#37B24D"/><path d="M43 14l5 5 8-9" fill="none" stroke="#fff" stroke-width="3.500"/></svg><h3>Escolha o seu plano</h3><p>Kit completo, com tudo. Ou só o Livro 1.</p></div>
+    <div><svg viewBox="0 0 64 64"><rect x="4" y="16" width="56" height="38" rx="6" fill="#E03131"/><rect x="4" y="24" width="56" height="9" fill="#3B0D0D"/><rect x="11" y="41" width="17" height="6" rx="2" fill="#fff"/><path d="M47 2l12 12-12 12-12-12z" fill="#FCC419" stroke="#E67700" stroke-width="2"/></svg><h3>Pague no Pix ou no cartão</h3><p>Um pagamento só, sem mensalidade.</p></div>
+    <div><svg viewBox="0 0 64 64"><path d="M4 14h20l6 7h30v34H4z" fill="#FCC419"/><path d="M4 26h56v29H4z" fill="#FFD95A"/><path d="M32 28v18M23 39l9 10 9-10" fill="none" stroke="#2B8A3E" stroke-width="7"/></svg><h3>Abra o seu e-mail</h3><p>O acesso vai para o e-mail que você colocar na compra.</p></div>
+    <div><svg viewBox="0 0 64 64"><rect x="8" y="4" width="28" height="52" rx="5" fill="#13294F"/><rect x="12" y="10" width="20" height="38" fill="#A5D8FF"/><path d="M14 40l6-10 5 6 3-4 3 8z" fill="#37B24D"/><rect x="28" y="30" width="32" height="18" rx="3" fill="#868E96"/><rect x="33" y="21" width="22" height="11" fill="#F1F3F5"/><rect x="33" y="41" width="22" height="18" fill="#fff" stroke="#868E96" stroke-width="2"/><path d="M37 47h14M37 53h9" stroke="#1C6FB8" stroke-width="2.500"/></svg><h3>Use no celular ou imprima</h3><p>As páginas são em A4, no tamanho da sua impressora.</p></div>
+  </div>
+  <a class="bt" href="#oferta">Quero o kit completo</a>
+</div></section>
+
+<!-- 14 perguntas -->
+<section class="fq"><h2 class="g p">Perguntas frequentes</h2><div class="q">
+  <details><summary>Preciso entender de imposto?</summary><p>Não. O kit foi feito para quem presta serviço. Você procura pelo que aconteceu e olha o desenho.</p></details>
+  <details><summary>Qual a diferença entre os dois planos?</summary><p>O kit completo tem os 6 livros, o mapa interativo e todos os bônus, por R$ 27,90. O básico tem só o Livro 1, com as 36 situações da nota, por R$ 17,90.</p></details>
+  <details><summary>Serve para MEI e para o Simples?</summary><p>Sim. O kit mostra como fica o MEI, o Simples e a empresa do regime regular.</p></details>
+  <details><summary>Serve para nota de produto?</summary><p>O foco é a nota de serviço. Quando o serviço leva peça junto, o Livro 1 mostra que é preciso separar.</p></details>
+  <details><summary>Quando a cobrança começa?</summary><p>A data em discussão é 1º de março de 2027 e ela ainda depende do STF. Isso está escrito no material, para você saber o que acompanhar.</p></details>
+  <details><summary>De onde vêm as regras?</summary><p>Da Emenda Constitucional 132/2023 e da Lei Complementar 214/2025, consultadas em dezembro de 2026. Os artigos aparecem nas páginas.</p></details>
+  <details><summary>O kit substitui o contador?</summary><p>Não. Ele ajuda você a entender, conferir e chegar com a pergunta certa. Alguns casos têm um aviso para confirmar com o contador antes de emitir.</p></details>
+  <details><summary>É livro impresso? Como eu pago?</summary><p>É digital, em PDF no tamanho A4. Você paga uma vez só, no Pix ou no cartão.</p></details>
+</div></section>
+
+<footer>
+  <p class="d">Direitos Reservados</p>
+  <p>Este site não é do governo, da Receita Federal, do Facebook, do Instagram nem do Google.</p>
+  <p><b>Kit Reforma na Mão</b> e coleção <b>Nota na Mão</b>: material educativo digital. Os valores nas páginas são exemplos. Os livros aparecem impressos nas imagens só para mostrar como ficam.</p>
+  <p>O kit mostra IBS e CBS no lugar de cinco impostos. O IPI continua para produtos ligados à Zona Franca.</p>
+  <p id="px" hidden>Esta página usa o pixel da Meta para medir os anúncios.</p>
+  <p>É proibido copiar ou revender este material sem autorização (Lei nº 9.610/98).</p>
+</footer>
+<div id="av" role="status"></div>
+
+<script>
+/* ===== O QUE O ERIC AJUSTA ===== */
+const CHECKOUT={basico:'https://pay.cakto.com.br/ai52h7p',completo:'https://pay.cakto.com.br/8ihi496'};            // links do checkout. Vazio = página em prévia
+const RISCADO={basico:'',completo:''};             // preço anterior, ex.: '47,90'. Só valor confirmado. Vazio = não aparece
+const DEPOIMENTOS=[];                              // relatos reais: {nome:'',quem:'',texto:'',foto:'img/x.webp',nota:5}. Vazio = trechos do material
+const PIXEL='1705273331229490';                    // pixel "Reforma na Mão". Só liga quando houver link de checkout; na prévia não conta nada
+// preço de cada item vendido separado. Precisa ser preço de verdade: o mesmo que ele terá se for vendido sozinho. '' = não aparece
+const VALOR={l1:'',l2:'',l3:'',l4:'',l5:'',l6:'',mapa:'',calc:'',cod:'',zap:'',olh:'',cola:'',ficha:'',glo:''};
+/* =============================== */
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),AZ='#13294F',PREVIA=!CHECKOUT.basico&&!CHECKOUT.completo;
+const num=s=>parseFloat(s.replace('.','').replace(',','.')),PRECO={basico:17.9,completo:27.9};let ta;
+function aviso(t){$('#av').textContent=t;$('#av').classList.add('on');clearTimeout(ta);ta=setTimeout(()=>$('#av').classList.remove('on'),2600)}
+$$('[data-plano]').forEach(a=>{const u=CHECKOUT[a.dataset.plano];if(u)a.href=u+(location.search?(u.includes('?')?'&':'?')+location.search.slice(1):'');else a.onclick=e=>{e.preventDefault();aviso('Prévia: o checkout ainda não foi ligado.')}});
+// pixel: a página marca visita e clique; InitiateCheckout e Purchase saem do checkout, para não contar em dobro
+if(PIXEL&&!PREVIA&&!/^(localhost|127\.|$)/.test(location.hostname)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',PIXEL);fbq('track','PageView');fbq('track','ViewContent',{content_name:'Kit Reforma na Mão',value:27.9,currency:'BRL'});
+$$('[data-plano]').forEach(a=>a.addEventListener('click',()=>fbq('trackCustom','CliqueComprar',{plano:a.dataset.plano,value:PRECO[a.dataset.plano],currency:'BRL'})));$('#px').hidden=false}
+$$('[data-de]').forEach(p=>{const v=RISCADO[p.dataset.de];p.innerHTML=v?`<s>de R$${v}</s> por:`:'Preço de lançamento:';if(v)$(`[data-ec=${p.dataset.de}]`).innerHTML=`Você economiza <b>R$${(num(v)-PRECO[p.dataset.de]).toFixed(2).replace('.',',')}</b>`});
+// valores: cada item, soma dos livros e soma de tudo (a soma só aparece se todos tiverem preço)
+{const rs=n=>'R$\u00a0'+n.toFixed(2).replace('.',','),so=f=>{const l=Object.keys(VALOR).filter(f).map(k=>VALOR[k]);return l.every(Boolean)?l.reduce((a,x)=>a+Math.round(num(x)*100),0)/100:0},T=so(()=>1),V={...VALOR,l:so(k=>/^l\d/.test(k)),tudo:T};
+$$('[data-v]').forEach(e=>{const v=V[e.dataset.v],n=typeof v=='string'?(v?num(v):0):v;if(n)e.innerHTML=e.closest('.va')?`Separado: <b>${rs(n)}</b>`:rs(n);else e.remove()});
+if(T){$('.so').hidden=false;$('#mv').innerHTML=`: <b>${rs(T-num(VALOR.l1))}</b> em material a mais`;if(!RISCADO.completo){$('[data-de=completo]').innerHTML=`Tudo separado: <s>${rs(T)}</s> No kit:`;$('[data-ec=completo]').innerHTML=`Você economiza <b>${rs(T-PRECO.completo)}</b>. Pagamento único`}}}
+if(DEPOIMENTOS.length){$('#dep h2').textContent='Veja o que nossos clientes estão dizendo';$('#dep>p').textContent='Relatos de quem comprou o kit.';$('#dep .ro').innerHTML=DEPOIMENTOS.map(d=>`<div class="de1">${d.foto?`<img class="av" src="${d.foto}" alt="">`:''}<h3>${d.nome}</h3><p>${d.quem}</p><p class="es" aria-label="${d.nota} de 5">${'★'.repeat(d.nota)}</p><p>${d.texto}</p></div>`).join('')}
+// só na prévia: vagas vazias no lugar dos relatos, para ver o formato. No ar (com checkout ligado) elas nunca aparecem
+if(PREVIA&&!DEPOIMENTOS.length)$('#dep').insertAdjacentHTML('beforeend','<p style="margin-top:22px"><b>Só na prévia:</b> vagas para os relatos de clientes</p><div class="ro">'+[1,2,3,4].map(i=>`<div class="de1" style="border:2px dashed #8a94a6"><h3>[Nome do cliente ${i}]</h3><p>[Profissão, cidade]</p><p class="es" aria-hidden="true">☆☆☆☆☆</p><p>[Relato real, com as palavras do cliente]</p></div>`).join('')+'</div>');
+// páginas e fotos correndo sem parar; as imagens só carregam quando o bloco chega perto
+function corre(id,l,w,h){const e=$(id);e.innerHTML=`<div class="tr" style="--n:${l.length}">${[...l,...l].map(s=>`<img data-s="img/${s}.webp" width="${w}" height="${h}" alt="">`).join('')}</div>`;new IntersectionObserver((x,o)=>{if(x[0].isIntersecting){o.disconnect();e.querySelectorAll('img').forEach(i=>i.src=i.dataset.s)}},{rootMargin:'350px'}).observe(e)}
+corre('#pags',['p1','p2','p4','p7','p3','p5','p6','p8','p9','p10'],420,594);corre('#fotos',['u1','u2','u3','u4','u5','u6','u7','u8'],480,480);
+// botão pulsa uma vez ao aparecer
+const ob=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('pu');ob.unobserve(e.target)}}),{threshold:.6});$$('.bt').forEach(b=>ob.observe(b));
+// mapa de demonstração
+const B=[['O que você fez','#8F5F00','Instalação em casa|Instalação para empresa|Conserto avulso|Contrato mensal|Visita técnica cobrada|Orçamento grátis|Material do cliente|Material seu|Reforma ou obra'],['Onde e para quem','#1C6B38','Conserto na oficina|Atendimento presencial|Serviço online|Imóvel em outra cidade|Cliente de outra cidade|Empresa que retém ISS|Órgão público|Cliente sem CPF|Matriz paga, filial recebe'],['Quanto entra na conta','#2F5C87','Abate a visita?|Desconto na hora|Desconto se pagar no prazo|Deslocamento cobrado|Reembolso de despesa|Sinal antes do serviço|Parcelado|Pix que cai menor|Troca de serviço'],['Deu ruim ou mudou','#B02020','Retorno na garantia|Garantia com peça paga|Brinde ou cortesia|Serviço cancelado|Nota com erro|Só o imposto errado|Desistiu depois do sinal|Simples: dentro ou fora|Sou MEI']].map(b=>[b[0],b[1],b[2].split('|')]);
+const V={1:[8,'Livro 4, pág. 5','Que cidade eu coloco?'],8:[8,'Livro 5, pág. 5','Quem comprou o chuveiro?'],12:[9,'Livro 4, pág. 5','Que cidade eu coloco?'],18:[9,'Livro 4, pág. 6','Quem paga? Quem recebe?'],20:[10,'Livro 2, pág. 3','Mesmo desconto. Sobra diferente.'],21:[10,'Livro 5, pág. 3','O desconto do dia 5.'],28:[11,'Livro 5, pág. 6','O dia em que a peça voltou.'],32:[11,'Livro 5, pág. 8','A nota que saiu errada.']};
+const z=n=>String(n).padStart(2,'0'),pa=$('#pa');let bl=2,passo=2,La=0;
+function no(t,cor,x,y,w,h,c,f,s='+'){const e=document.createElement(f?'button':'div');if(f){e.type='button';e.onclick=f}e.className='nd '+c;e.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${cor};border-color:${cor}`;e.innerHTML=`<span>${t}</span>`+(s?`<i aria-hidden="true">${s}</i>`:'');pa.append(e);return e}
+function tela(p,b=bl,foco){passo=p;bl=b;La=pa.clientWidth;const H=372,W=Math.min(La,520),o0=(La-W)/2,m=o0+12;pa.innerHTML='';$('#vt').style.visibility=p>1?'visible':'hidden';$('#vt').textContent=p==2?'Ver tudo':'Voltar';
+ if(p==1||p==2){const r=p==1,q=r?B.map((x,i)=>[x[0],x[1],i]):Object.keys(V).filter(n=>Math.floor((n-1)/9)==b).map(n=>[z(n)+' '+B[b][2][(n-1)%9],B[b][1],+n]);
+  if(!r)q.push(['e mais 7 no mapa completo','#9AA3B2',0]);$('#di').textContent=r?'Escolha o que aconteceu':'Toque na situação';
+  const w0=Math.min(120,W*.32),x1=m+w0+Math.min(46,W*.1),w1=Math.min(300,o0+W-x1-12),h=r?58:62,g=r?26:34,y0=(H-q.length*h-(q.length-1)*g)/2-4;let s='';
+  no(r?'O que aconteceu hoje?':B[b][0],r?AZ:B[b][1],m,H/2-46,w0,92,'ra',r?null:()=>tela(1),'');
+  const dica=r?2:0;q.forEach((o,i)=>{const y=y0+i*(h+g),a=m+w0,c=(a+x1)/2,yc=y+h/2;s+=`<path pathLength="1" stroke="${o[1]}" d="M${a} ${H/2}C${c} ${H/2} ${c} ${yc} ${x1} ${yc}"/>`;
+   const e=o[2]||r?no(o[0],o[1],x1,y,w1,h,(r?'':'fo ')+(i==dica?'dica':''),()=>r?tela(2,o[2],1):ficha(o[2]),r?'+':'›'):no(o[0],o[1],x1,y,w1,h,'mais',null,'');if(foco&&i==dica)e.focus({preventScroll:true})});
+  pa.insertAdjacentHTML('afterbegin',`<svg aria-hidden="true">${s}</svg>`)}}
+function ficha(n){passo=3;const v=V[n],t=B[Math.floor((n-1)/9)][2][(n-1)%9];$('#di').textContent='Seu quadro';$('#vt').textContent='Voltar';pa.insertAdjacentHTML('beforeend',`<div id="fi"><img src="img/q${z(n)}.webp" alt="Quadro ${z(n)}: ${t}"><div><p>Está no<b>Livro 1, pág. ${v[0]}</b></p><p>Quer ir mais fundo?<b>${v[1]}</b>${v[2]}</p><p><a href="#oferta">Quero o mapa completo</a></p></div></div>`);pa.querySelectorAll('.nd').forEach(e=>e.inert=true)}
+$('#vt').onclick=()=>tela(passo==3?2:1);tela(2,2);addEventListener('resize',()=>{if(pa.clientWidth!=La&&passo<3)tela(passo)});
+</script>
+</body>
+</html>
