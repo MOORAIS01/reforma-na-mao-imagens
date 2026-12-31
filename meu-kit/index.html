@@ -6,6 +6,11 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#009739">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Reforma na Mão">
+<link rel="icon" type="image/png" sizes="192x192" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-180.png">
 <title>Área do cliente | Reforma na Mão</title>
 <style>
 @font-face{font-family:Figtree;src:url(f.woff2) format("woff2");font-weight:400 900;font-display:swap}
@@ -218,7 +223,7 @@ document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>history.state&&hi
 $('f').onsubmit=e=>{e.preventDefault();tenta($('cod').value)};
 $('sair').onclick=()=>{guarda(null);location.replace(location.pathname)};
 if(history.state)history.replaceState(null,'');
-{const h=limpa(decodeURIComponent(location.hash.slice(1)));if(h){history.replaceState(null,'',location.pathname);$('cod').value=h;tenta(h)}else{const g=guardado();if(g)tenta(g,1)}}
+{/* #v=chave da previa: volta para o endereco, para o atalho na tela do celular abrir direto */const v=/^#v=(\w+)$/.exec(location.hash);if(v)history.replaceState(null,'',location.pathname+'?_vercel_share='+v[1]);const h=limpa(decodeURIComponent(location.hash.slice(1)));if(h){history.replaceState(null,'',location.pathname);$('cod').value=h;tenta(h)}else{const g=guardado();if(g)tenta(g,1)}}
 </script>
 </body>
 </html>
